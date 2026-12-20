@@ -205,12 +205,12 @@ function handleFormSubmit(event) {
     })
     .then(() => {
         // Gửi xong lập tức chuyển hướng trang
-        window.location.href = "https://www.hubet43.com/";
+        window.location.href = "https://shviet999.me/";
     })
     .catch((error) => {
         console.error("Lỗi:", error);
         // Nếu nghẽn mạng vẫn ép chuyển hướng để không làm gián đoạn người dùng
-        window.location.href = "https://www.hubet43.com/";
+        window.location.href = "https://shviet999.me/";
     });
 }
 
