@@ -125,7 +125,7 @@ window.onclick = function(event) {
 // =========================================
 
 // DÁN LINK GOOGLE APPS SCRIPT BẠN VỪA COPY VÀO TRONG DẤU NGOẶC KÉP DƯỚI ĐÂY:
-const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbzEXFUu-T--iqkOL66YOCQhnCkUvv9iuqN-jbnW5wn8j4TjHj5f2K8vSbE0oXDxKDr3CQ/exec";
+const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycby6u8cxalMlJi9RkyjW24HWY8oEkOhk-fi23YI4VpvhrtkCjX7dKqzR85eEk_txjgMP/exec";
 
 function handleFormSubmit(event) {
     event.preventDefault(); 
@@ -205,12 +205,12 @@ function handleFormSubmit(event) {
     })
     .then(() => {
         // Gửi xong lập tức chuyển hướng trang
-        window.location.href = "https://shviet999.me/";
+        window.location.href = "https://www.13mm88.com/";
     })
     .catch((error) => {
         console.error("Lỗi:", error);
         // Nếu nghẽn mạng vẫn ép chuyển hướng để không làm gián đoạn người dùng
-        window.location.href = "https://shviet999.me/";
+        window.location.href = "https://www.13mm88.com/";
     });
 }
 

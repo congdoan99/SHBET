@@ -12,28 +12,28 @@
     /* Background */
     --bg-dark: #FFFFFF;
     --bg-header: #FFFFFF;
-    --bg-menu: #08AFC5;
-    --bg-notice: #F3FAFB;
+    --bg-menu: #D71920;
+    --bg-notice: #FFF7F7;
 
     /* Primary Colors */
-    --primary-color: #08AFC5;
-    --menu-blue: #08AFC5;
+    --primary-color: #D71920;
+    --menu-blue: #D71920;
 
     /* Text Colors */
     --text-light: #FFFFFF;
-    --text-dark: #263B43;
+    --text-dark: #2B2B2B;
 
     /* Button Colors */
-    --btn-yellow: #08AFC5;
-    --btn-dark: #079BB5;
-    --btn-orange: #08AFC5;
+    --btn-yellow: #D71920;
+    --btn-dark: #B5121B;
+    --btn-orange: #D71920;
 
     /* Border */
-    --border-color: #D5EDF0;
+    --border-color: #F2C9CB;
 }
 body {
     background-color: var(--bg-dark);
-    color: var(--text-light);
+    color: var(--text-dark);
     padding-bottom: 70px;
 }
 
@@ -45,7 +45,7 @@ body {
    2. HEADER (Ghim cố định khi cuộn)
    ========================================= */
 .top-header {
-    background: #b3eff7;
+    background: #B5121B;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -63,7 +63,7 @@ body {
 }
 
 .logo img {
-    height: 60px;
+    height: 80px;
     width: auto;
     object-fit: contain;
 }
@@ -92,17 +92,17 @@ body {
 
 .btn-login,
 .btn-play {
-    background-color: #08AFC5;
+    background-color: #2b2222;
     color: #FFFFFF;
 }
 
 .btn-register {
-    background-color: #079BB5;
+    background-color: #bea222;
     color: #FFFFFF;
 }
 
 .btn-support {
-    background-color: #08AFC5;
+    background-color: #D71920;
     color: #FFFFFF;
     border-radius: 50% !important;
     width: 38px;
@@ -119,8 +119,8 @@ body {
    ========================================= */
 
 .main-nav {
-    background-color: #08AFC5;
-    border-bottom: 2px solid #D5EDF0;
+    background-color: #D71920;
+    border-bottom: 2px solid #F2C9CB;
 }
 
 .main-nav ul {
@@ -147,7 +147,7 @@ body {
 
 .main-nav ul li.active,
 .main-nav ul li:hover {
-    color: #EAFBFD;
+    color: #FFF1F1;
 }
 
 /* BADGE */
@@ -167,7 +167,7 @@ body {
     color: #FFFFFF;
     white-space: nowrap;
 
-    box-shadow: 0 2px 4px rgba(0, 80, 90, 0.25);
+    box-shadow: 0 2px 4px rgba(100, 0, 0, 0.25);
 }
 
 .main-nav .badge-hot {
@@ -188,7 +188,7 @@ body {
 .banner-section {
     width: 100%;
     overflow: hidden;
-    background-color: #1a1c29;
+    background-color: #FFFFFF;
 }
 
 .slider-container {
@@ -238,7 +238,7 @@ body {
     padding: 0;
 
     background-color: rgba(255, 255, 255, 0.2);
-    color: #ff9800;
+    color: #D71920;
     border: none;
     border-radius: 50%;
 
@@ -305,14 +305,14 @@ body {
     gap: 10px;
 
     padding: 10px;
-    background-color: #F3FAFB;
-    color: #08AFC5;
-    border: 1px solid #D5EDF0;
+    background-color: #FFF7F7;
+    color: #D71920;
+    border: 1px solid #F2C9CB;
 }
 
 .announcement-bar i {
     flex-shrink: 0;
-    color: #08AFC5;
+    color: #D71920;
 }
 
 /* =========================================
@@ -324,14 +324,14 @@ body {
 ========================= */
 
 .features-section {
-    background-color: #F3FAFB;
+    background-color: #FFF7F7;
     padding: 50px 20px;
     text-align: center;
 }
 
 .features-title,
 .section-title {
-    color: #08AFC5;
+    color: #D71920;
     font-size: 28px;
     font-weight: bold;
     margin: 0 0 40px;
@@ -372,14 +372,14 @@ body {
 }
 
 .feature-name {
-    color: #08AFC5;
+    color: #D71920;
     font-size: 16px;
     font-weight: bold;
     margin-bottom: 15px;
 }
 
 .feature-desc {
-    color: #607D85;
+    color: #666666;
     font-size: 14px;
     line-height: 1.5;
 }
@@ -387,7 +387,7 @@ body {
 .feature-divider {
     width: 1px;
     flex: 0 0 1px;
-    background-color: #08AFC5;
+    background-color: #D71920;
     opacity: 0.6;
     margin: 30px 0;
 }
@@ -420,14 +420,14 @@ body {
     flex-shrink: 0;
     background: none;
     border: none;
-    color: #08AFC5;
+    color: #D71920;
     font-size: 24px;
     cursor: pointer;
     transition: color 0.3s ease;
 }
 
 .tab-arrow:hover {
-    color: #079BB5;
+    color: #B5121B;
 }
 
 .tabs-list {
@@ -440,8 +440,8 @@ body {
 
 .tab-btn {
     background-color: #FFFFFF;
-    color: #607D85;
-    border: 1px solid #D5EDF0;
+    color: #666666;
+    border: 1px solid #F2C9CB;
     padding: 8px 18px;
     border-radius: 20px;
     font-size: 13px;
@@ -453,9 +453,9 @@ body {
 
 .tab-btn:hover,
 .tab-btn.active {
-    background-color: #08AFC5;
+    background-color: #D71920;
     color: #FFFFFF;
-    border-color: #08AFC5;
+    border-color: #D71920;
 }
 
 
@@ -490,9 +490,9 @@ body {
     box-sizing: border-box;
     border-radius: 50%;
     padding: 5px;
-    background: linear-gradient(180deg, #19C9DC 0%, #079BB5 100%);
+    background: linear-gradient(180deg, #F0444B 0%, #B5121B 100%);
     margin-bottom: 15px;
-    box-shadow: 0 4px 10px rgba(8, 175, 197, 0.25);
+    box-shadow: 0 4px 10px rgba(215, 25, 32, 0.25);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -511,7 +511,7 @@ body {
 .game-title {
     width: 90%;
     box-sizing: border-box;
-    background-color: #08AFC5;
+    background-color: #D71920;
     color: #FFFFFF;
     font-size: 13px;
     font-weight: bold;
@@ -726,7 +726,7 @@ body {
         align-items: center;
         color: #FFFFFF;
         cursor: pointer;
-        background-color: rgba(8, 175, 197, 0.85);
+        background-color: rgba(215, 25, 32, 0.85);
         padding: 5px 8px;
         border-radius: 5px;
     }
@@ -767,21 +767,21 @@ body {
     .m-btn:active { opacity: 0.7; }
 
     .m-btn-register {
-        background-color: #08AFC5;
+        background-color: #D71920;
         color: #FFFFFF;
         border: none;
     }
 
     .m-btn-login {
         background-color: #FFFFFF;
-        color: #08AFC5;
-        border: 1px solid #08AFC5;
+        color: #D71920;
+        border: 1px solid #D71920;
     }
 
     /* Menu Cuộn Ngang Mobile */
     .mobile-scroll-menu {
         display: block !important;
-        background-color: #EAFBFD;
+        background-color: #FFF1F1;
         margin: 10px 15px;
         border-radius: 30px;
         overflow-x: auto;
@@ -802,7 +802,7 @@ body {
     }
 
     .mobile-scroll-menu li {
-        color: #263B43;
+        color: #2B2B2B;
         font-size: 14px;
         font-weight: bold;
         cursor: pointer;
@@ -812,7 +812,7 @@ body {
     }
 
     .mobile-scroll-menu li.active {
-        background-color: #08AFC5;
+        background-color: #D71920;
         color: #FFFFFF;
     }
 
@@ -841,18 +841,18 @@ body {
         position: relative;
         display: flex;
         flex-direction: column;
-        box-shadow: 0 2px 4px rgba(8, 175, 197, 0.15);
+        box-shadow: 0 2px 4px rgba(215, 25, 32, 0.15);
         background-size: cover;
         background-position: center top;
         background-repeat: no-repeat;
-        background-color: #EAFBFD;
+        background-color: #FFF1F1;
     }
 
     .m-category-tag {
         position: absolute;
         top: 0;
         right: 0;
-        background-color: #08AFC5;
+        background-color: #D71920;
         color: #FFFFFF;
         font-size: 8px;
         font-weight: bold;
@@ -862,7 +862,7 @@ body {
     }
 
     .m-game-title {
-        background-color: rgba(8, 175, 197, 0.92);
+        background-color: rgba(215, 25, 32, 0.92);
         color: #FFFFFF;
         font-size: 9px;
         font-weight: bold;
@@ -881,7 +881,7 @@ body {
         left: 0;
         width: 100%;
         background-color: #FFFFFF;
-        border-top: 1px solid #D5EDF0;
+        border-top: 1px solid #F2C9CB;
         z-index: 1000;
         padding-bottom: env(safe-area-inset-bottom);
     }
@@ -900,7 +900,7 @@ body {
         text-align: center;
         font-size: 10px;
         font-weight: bold;
-        color: #607D85;
+        color: #666666;
         cursor: pointer;
         flex: 1;
         transition: color 0.3s;
@@ -911,7 +911,7 @@ body {
         justify-content: center;
     }
 
-    .bottom-nav li.active { color: #08AFC5; }
+    .bottom-nav li.active { color: #D71920; }
 
     .bottom-nav i {
         font-size: 22px;
@@ -930,7 +930,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 30, 40, 0.65);
+    background-color: rgba(40, 0, 0, 0.65);
     z-index: 2000;
     justify-content: center;
     align-items: center;
@@ -950,8 +950,8 @@ body {
     border-radius: 12px;
     padding: 20px;
     position: relative;
-    box-shadow: 0 8px 25px rgba(0, 100, 120, 0.2);
-    border: 1px solid #D5EDF0;
+    box-shadow: 0 8px 25px rgba(120, 0, 0, 0.18);
+    border: 1px solid #F2C9CB;
     box-sizing: border-box;
 }
 
@@ -987,19 +987,19 @@ body {
 }
 
 .modal-slogan {
-    color: #263B43;
+    color: #2B2B2B;
     font-size: 13px;
     margin-bottom: 5px;
 }
 
 .modal-sub-slogan {
-    color: #607D85;
+    color: #666666;
     font-size: 11px;
     font-weight: bold;
 }
 
 .modal-sub-slogan span {
-    color: #08AFC5;
+    color: #D71920;
 }
 
 
@@ -1007,8 +1007,8 @@ body {
 .auth-tabs {
     display: flex;
     align-items: center;
-    background: #08AFC5;
-    border: 1px solid #08AFC5;
+    background: #D71920;
+    border: 1px solid #D71920;
     border-radius: 40px;
     padding: 3px;
     margin-bottom: 20px;
@@ -1032,7 +1032,7 @@ body {
 /* TAB ĐANG ĐƯỢC CHỌN */
 .auth-tab-btn.active {
     background: #FFFFFF;
-    color: #08AFC5;
+    color: #D71920;
 }
 
 /* HIỆU ỨNG HOVER */
@@ -1060,9 +1060,9 @@ body {
     width: 100%;
     padding: 12px 15px;
     background-color: #FFFFFF;
-    border: 1px solid #D5EDF0;
+    border: 1px solid #F2C9CB;
     border-radius: 8px;
-    color: #263B43;
+    color: #2B2B2B;
     font-size: 14px;
     outline: none;
     box-sizing: border-box;
@@ -1071,13 +1071,13 @@ body {
 
 /* CHỮ GỢI Ý */
 .input-group input::placeholder {
-    color: #9AAEB3;
+    color: #999999;
 }
 
 /* KHI CLICK VÀO INPUT */
 .input-group input:focus {
-    border-color: #08AFC5;
-    box-shadow: 0 0 0 2px rgba(8, 175, 197, 0.1);
+    border-color: #D71920;
+    box-shadow: 0 0 0 2px rgba(215, 25, 32, 0.1);
 }
 
 /* ICON HIỆN / ẨN MẬT KHẨU */
@@ -1086,7 +1086,7 @@ body {
     right: 15px;
     top: 50%;
     transform: translateY(-50%);
-    color: #08AFC5;
+    color: #D71920;
     cursor: pointer;
 }
 
@@ -1096,7 +1096,7 @@ body {
 .phone-group {
     display: flex;
     background-color: #FFFFFF;
-    border: 1px solid #D5EDF0;
+    border: 1px solid #F2C9CB;
     border-radius: 8px;
     overflow: hidden;
     transition: border-color 0.3s ease;
@@ -1104,8 +1104,8 @@ body {
 }
 
 .phone-group:focus-within {
-    border-color: #08AFC5;
-    box-shadow: 0 0 0 2px rgba(8, 175, 197, 0.1);
+    border-color: #D71920;
+    box-shadow: 0 0 0 2px rgba(215, 25, 32, 0.1);
 }
 
 /* MÃ QUỐC GIA */
@@ -1113,11 +1113,11 @@ body {
     display: flex;
     align-items: center;
     padding: 0 10px;
-    background-color: #F3FAFB;
-    color: #263B43;
+    background-color: #FFF7F7;
+    color: #2B2B2B;
     font-weight: bold;
     font-size: 14px;
-    border-right: 1px solid #D5EDF0;
+    border-right: 1px solid #F2C9CB;
     white-space: nowrap;
 }
 
@@ -1134,7 +1134,7 @@ body {
     border: none;
     background: transparent;
     margin-bottom: 0;
-    color: #263B43;
+    color: #2B2B2B;
     outline: none;
 }
 
@@ -1149,24 +1149,24 @@ body {
 .checkbox-group input {
     margin-right: 8px;
     cursor: pointer;
-    accent-color: #08AFC5;
+    accent-color: #D71920;
 }
 
 .checkbox-group label {
-    color: #263B43;
+    color: #2B2B2B;
     font-size: 12px;
     font-weight: bold;
     cursor: pointer;
 }
 
 .checkbox-group label span {
-    color: #08AFC5;
+    color: #D71920;
 }
 
 /* THÔNG BÁO BẢO MẬT */
 .security-notice {
     text-align: center;
-    color: #607D85;
+    color: #666666;
     font-size: 11px;
     margin-bottom: 15px;
     line-height: 1.5;
@@ -1181,24 +1181,24 @@ body {
     border-radius: 25px;
     background: linear-gradient(
         180deg,
-        #19C9DC 0%,
-        #079BB5 100%
+        #F0444B 0%,
+        #B5121B 100%
     );
     color: #FFFFFF;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 4px 10px rgba(8, 175, 197, 0.3);
+    box-shadow: 0 4px 10px rgba(215, 25, 32, 0.3);
     transition: all 0.25s ease;
 }
 
 .submit-btn:hover {
     background: linear-gradient(
         180deg,
-        #20D3E5 0%,
-        #078CA5 100%
+        #FF5A60 0%,
+        #990F18 100%
     );
-    box-shadow: 0 5px 14px rgba(8, 175, 197, 0.4);
+    box-shadow: 0 5px 14px rgba(215, 25, 32, 0.4);
 }
 
 .submit-btn:active {
